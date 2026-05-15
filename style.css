@@ -1,0 +1,222 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fafafa;
+    color: #333;
+}
+
+.navbar {
+    background-color: rgb(56, 73, 53);
+    color: white;
+    width: 100%;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+.logo-section h1 {
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-menu li {
+    list-style: none;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+.nav-menu a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #8fcf82 0%, #5f8c56 100%);
+    color: white;
+    min-height: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero-content {
+    max-width: 900px;
+}
+
+.hero-content h2 {
+    font-size: 42px;
+    margin-bottom: 16px;
+    line-height: 1.1;
+}
+
+.hero-content p {
+    font-size: 18px;
+    opacity: 0.95;
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.card-container {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+}
+
+.card1 {
+    background-color: white;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    min-height: 360px;
+}
+
+.card1:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.15);
+}
+
+.card1 img {
+    height: 140px;
+    width: 140px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+.card1:hover img {
+    transform: scale(1.05);
+}
+
+.card-title {
+    margin-bottom: 14px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #2f3a2b;
+}
+
+.card1 p {
+    margin-bottom: 22px;
+    color: #6b6b6b;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.card1 button {
+    background: linear-gradient(135deg, #9edb8f 0%, #5a7a48 100%);
+    color: white;
+    border: none;
+    padding: 12px 26px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card1 button:hover {
+    background: linear-gradient(135deg, #a9ef9f 0%, #5f8b4a 100%);
+    transform: scale(1.05);
+    box-shadow: 0 6px 14px rgba(45, 46, 36, 0.16);
+}
+
+.card1 button:active {
+    transform: scale(0.98);
+}
+
+.footer {
+    background: linear-gradient(135deg, rgb(158, 216, 158), #8bbf77);
+    color: white;
+    text-align: center;
+    padding: 24px 0;
+    margin-top: 40px;
+    box-shadow: inset 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 30px;
+    font-size: 14px;
+    opacity: 0.95;
+}
+
+@media (max-width: 768px) {
+    .navbar-container {
+        flex-direction: column;
+        gap: 20px;
+        padding: 0 20px;
+    }
+
+    .nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .hero-section {
+        min-height: 260px;
+        padding: 40px 20px;
+    }
+
+    .hero-content h2 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .card1 {
+        min-height: auto;
+        padding: 20px;
+    }
+}
+
+
+
+
+
